@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Verified Day 2 tools; existing runtime dependencies remain pinned unchanged.
+pytest==9.2.0
+httpx==0.29.0
+ruff==0.17.6

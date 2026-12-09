@@ -1,0 +1,129 @@
+Verified 2026-12-09; Python 3.13.17; existing .venv
+
+COMMAND: python -m ruff format day-02-collections-and-control-flow
+15 files left unchanged
+Exit code: 0
+
+COMMAND: python -m ruff check day-02-collections-and-control-flow
+All checks passed!
+Exit code: 0
+
+COMMAND: python -m compileall -q day-02-collections-and-control-flow
+Exit code: 0
+
+COMMAND: python -m pytest day-02-collections-and-control-flow\test_main.py -v
+============================= test session starts =============================
+platform win32 -- Python 3.13.17, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\ravig\OneDrive\Desktop\FastAPI\fastapi-learning-roadmap\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ravig\OneDrive\Desktop\FastAPI\fastapi-learning-roadmap
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 78 items
+
+day-02-collections-and-control-flow/test_main.py::test_exact_endpoint_results[/-expected0] PASSED [  1%]
+day-02-collections-and-control-flow/test_main.py::test_exact_endpoint_results[/health-expected1] PASSED [  2%]
+day-02-collections-and-control-flow/test_main.py::test_exact_endpoint_results[/assets/temperature/statistics-expected2] PASSED [  3%]
+day-02-collections-and-control-flow/test_main.py::test_exact_endpoint_results[/assets/status/counts-expected3] PASSED [  5%]
+day-02-collections-and-control-flow/test_main.py::test_exact_endpoint_results[/assets/health-map-expected4] PASSED [  6%]
+day-02-collections-and-control-flow/test_main.py::test_exact_endpoint_results[/assets/validation-expected5] PASSED [  7%]
+day-02-collections-and-control-flow/test_main.py::test_dashboard_and_analytics PASSED [  8%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[-ids0] PASSED [ 10%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?search=%20PuMP%20-ids1] PASSED [ 11%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?is_active=true-ids2] PASSED [ 12%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?is_active=false-ids3] PASSED [ 14%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?search=pump&is_active=false-ids4] PASSED [ 15%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?search=absent-ids5] PASSED [ 16%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?sort_by=temperature&sort_order=desc-ids6] PASSED [ 17%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?sort_by=name-ids7] PASSED [ 19%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?page=2&page_size=2-ids8] PASSED [ 20%]
+day-02-collections-and-control-flow/test_main.py::test_assets_queries[?page=99-ids9] PASSED [ 21%]
+day-02-collections-and-control-flow/test_main.py::test_pagination_metadata PASSED [ 23%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?page=0] PASSED [ 24%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?page_size=0] PASSED [ 25%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?page_size=101] PASSED [ 26%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?page=x] PASSED [ 28%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?sort_by=unknown] PASSED [ 29%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?sort_order=down] PASSED [ 30%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets?is_active=maybe] PASSED [ 32%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/lookup/abc] PASSED [ 33%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/lookup/1.5] PASSED [ 34%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/lookup/-1] PASSED [ 35%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/lookup/0] PASSED [ 37%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/sensor/retry?max_attempts=0] PASSED [ 38%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/sensor/retry?max_attempts=11] PASSED [ 39%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/sensor/retry?success_at=21] PASSED [ 41%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/sensor/retry?success_at=0] PASSED [ 42%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/permissions/check?role=root] PASSED [ 43%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/health?temperature=-1] PASSED [ 44%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/health?temperature=nan] PASSED [ 46%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/health?pressure=inf] PASSED [ 47%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/health?temperature=-inf] PASSED [ 48%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/validation?readings=nan] PASSED [ 50%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/validation?readings=inf] PASSED [ 51%]
+day-02-collections-and-control-flow/test_main.py::test_invalid_queries[/assets/validation?readings=-1] PASSED [ 52%]
+day-02-collections-and-control-flow/test_main.py::test_classification[45-90-True-Normal] PASSED [ 53%]
+day-02-collections-and-control-flow/test_main.py::test_classification[60-100-True-Normal] PASSED [ 55%]
+day-02-collections-and-control-flow/test_main.py::test_classification[60.1-100-True-Warning] PASSED [ 56%]
+day-02-collections-and-control-flow/test_main.py::test_classification[80-150-True-Warning] PASSED [ 57%]
+day-02-collections-and-control-flow/test_main.py::test_classification[80.1-100-True-Critical] PASSED [ 58%]
+day-02-collections-and-control-flow/test_main.py::test_classification[45-150.1-True-Critical] PASSED [ 60%]
+day-02-collections-and-control-flow/test_main.py::test_classification[100-200-False-Offline] PASSED [ 61%]
+day-02-collections-and-control-flow/test_main.py::test_classification[-1-90-True-Invalid reading] PASSED [ 62%]
+day-02-collections-and-control-flow/test_main.py::test_classification[nan-90-True-Invalid reading] PASSED [ 64%]
+day-02-collections-and-control-flow/test_main.py::test_classification[45-inf-True-Invalid reading] PASSED [ 65%]
+day-02-collections-and-control-flow/test_main.py::test_health_route PASSED [ 66%]
+day-02-collections-and-control-flow/test_main.py::test_retry_success PASSED [ 67%]
+day-02-collections-and-control-flow/test_main.py::test_retry_failure PASSED [ 69%]
+day-02-collections-and-control-flow/test_main.py::test_permissions[viewer-required0-True-missing0] PASSED [ 70%]
+day-02-collections-and-control-flow/test_main.py::test_permissions[viewer-required1-False-missing1] PASSED [ 71%]
+day-02-collections-and-control-flow/test_main.py::test_permissions[operator-required2-True-missing2] PASSED [ 73%]
+day-02-collections-and-control-flow/test_main.py::test_permissions[admin-required3-False-missing3] PASSED [ 74%]
+day-02-collections-and-control-flow/test_main.py::test_grouping PASSED   [ 75%]
+day-02-collections-and-control-flow/test_main.py::test_lookup PASSED     [ 76%]
+day-02-collections-and-control-flow/test_main.py::test_summary_options_numbered PASSED [ 78%]
+day-02-collections-and-control-flow/test_main.py::test_sensor_validation PASSED [ 79%]
+day-02-collections-and-control-flow/test_main.py::test_empty_collections PASSED [ 80%]
+day-02-collections-and-control-flow/test_main.py::test_nonfinite_statistics[nan] PASSED [ 82%]
+day-02-collections-and-control-flow/test_main.py::test_nonfinite_statistics[inf] PASSED [ 83%]
+day-02-collections-and-control-flow/test_main.py::test_nonfinite_statistics[-inf] PASSED [ 84%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[01_conditional_statements] PASSED [ 85%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[02_for_loops] PASSED [ 87%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[03_while_loops] PASSED [ 88%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[04_list_operations] PASSED [ 89%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[05_tuples_and_unpacking] PASSED [ 91%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[06_set_operations] PASSED [ 92%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[07_dictionary_operations] PASSED [ 93%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[08_comprehensions] PASSED [ 94%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[09_builtin_functions] PASSED [ 96%]
+day-02-collections-and-control-flow/test_main.py::test_executable_lessons[10_coding_exercises] PASSED [ 97%]
+day-02-collections-and-control-flow/test_main.py::test_exercise_edge_cases PASSED [ 98%]
+day-02-collections-and-control-flow/test_main.py::test_route_inventory PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\ravig\OneDrive\Desktop\FastAPI\fastapi-learning-roadmap\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 78 passed, 1 warning in 1.11s ========================
+Exit code: 0
+
+COMMAND: python -m pytest tests -v
+============================= test session starts =============================
+platform win32 -- Python 3.13.17, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\ravig\OneDrive\Desktop\FastAPI\fastapi-learning-roadmap\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ravig\OneDrive\Desktop\FastAPI\fastapi-learning-roadmap
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 2 items
+
+tests/test_day_01.py::ApiTests::test_all_apps
+tests/test_day_01.py::ApiTests::test_all_apps PASSED                     [ 50%]
+tests/test_day_01.py::ApiTests::test_health_boundaries_and_empty_dashboard PASSED [100%]
+
+==================== 2 passed, 4 subtests passed in 5.28s =====================
+Exit code: 0
+
+COMMAND: python -m pip check
+No broken requirements found.
+Exit code: 0

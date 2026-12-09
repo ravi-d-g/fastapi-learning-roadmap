@@ -1,0 +1,13 @@
+Actual Chromium browser verification — 2026-12-10
+
+PASS: Overview and all ten navigation links load; static assets return 200.
+PASS: All 73 topic operations run real POST requests; displayed output matches Python; copy/reset/step controls work.
+PASS: Dynamic health inputs, prediction pass/fail and invalid range errors verified.
+PASS: Malformed editor JSON rejected; XSS rendered as text; Venn diagram shown.
+PASS: All 15 challenges / 31 fixtures pass; solutions reveal; reference success does not mark independence; self-report persists.
+PASS: All 17 GET endpoints work in Explorer; status/URL/timing/JSON, comparisons, copying, invalid query and reset verified.
+PASS: Asset KPIs/charts, filtering, empty results, sorting, pagination, details and five original-API simulators verified.
+PASS: 30-question grading, explanations, retake and separate topic assessments verified with real backend responses.
+PASS: Progress export/persistence, theme persistence, confirmed/cancelled reset and desktop/tablet/mobile overflow checks passed.
+PASS: Loading state, intentional offline error and network recovery verified.
+PASS: No unexpected browser console/page errors, failed requests or HTTP errors.

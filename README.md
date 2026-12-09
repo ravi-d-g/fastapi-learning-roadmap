@@ -1,14 +1,24 @@
 # fastapi-learning-roadmap
 
 A 30-day Python and FastAPI learning repository. Day 1 contains Python fundamentals
-and progressively richer, read-only FastAPI examples. Days 2-30 are not implemented.
+and progressively richer, read-only FastAPI examples. Day 2 adds collections,
+control flow and a tested Industrial Asset Management API. Days 3-30 remain planned.
 
 ## Learning objectives
 
 Practice Python values, annotations, conversion, operators, strings and functions;
 then apply them to routes, path parameters, searching and asset health summaries.
 See [Day 1](day-01-python-fundamentals/README.md) for topics and endpoint examples,
-and [learning progress](LEARNING_PROGRESS.md) for verified status.
+[Day 2](day-02-collections-and-control-flow/README.md) for the complete practical
+syllabus and API, and [learning progress](LEARNING_PROGRESS.md) for verified status.
+Install Day 2 test tools with `python -m pip install -r requirements-dev.txt`.
+
+Day 2 also includes a browser learning workbench with 73 Python operations,
+15 challenges, a 30-question assessment, an asset dashboard and API Explorer.
+From the Day 2 directory, run `python -m uvicorn main:app --reload` using the
+virtual environment, then open http://localhost:8000/playground.
+No Node setup or separate frontend server is required. Optional Chromium tests
+use `requirements-browser.txt`; see the Day 2 README for commands and actual results.
 
 ## Setup
 
