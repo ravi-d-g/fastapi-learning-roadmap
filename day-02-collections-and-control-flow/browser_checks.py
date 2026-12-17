@@ -422,7 +422,7 @@ def main() -> None:
         else:
             raise RuntimeError("Browser test server did not start")
         checks = verify(base_url)
-        report = "Actual Chromium browser verification — 2026-12-10\n\n" + "\n".join(
+        report = "Actual Chromium browser verification — 2026-12-17\n\n" + "\n".join(
             "PASS: " + check for check in checks
         )
         (ROOT / "BROWSER_RESULTS.txt").write_text(report + "\n", encoding="utf-8")

@@ -1,0 +1,28 @@
+........................................................................ [ 18%]
+........................................................................ [ 37%]
+........................................................................ [ 55%]
+........................................................................ [ 74%]
+........................................................................ [ 92%]
+.............................                                        [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\ravig\OneDrive\Desktop\FastAPI\fastapi-learning-roadmap\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+389 passed, 1 warning, 4 subtests passed in 14.52s
+
+Additional verified checks (2026-12-17):
+- Day 3 collection: 107 cases from 34 test functions (28 new + 6 starter functions).
+- Ruff format --check .: 60 files already formatted.
+- Ruff check .: All checks passed.
+- compileall: exit 0 for root, runtime, tests and all three lesson directories.
+- node --check workshop/static/day03.js: exit 0.
+- pip check: No broken requirements found.
+- python -m workshop.day03: all 30 explicit reference fixtures passed.
+- OpenAPI: 41 HTTP operations / 40 paths; 9 operations belong to Day 3.
+- Existing Day 2 Chromium suite: passed; see its BROWSER_RESULTS.txt.
+- Day 3 Chromium and real HTTP smoke: see BROWSER_RESULTS.txt.
+- Live Render baseline: /health, /playground, /docs and /playground/day-03
+  each timed out after a 25-second read timeout. Live health is unverified.
+- No commit, push, or deployment performed. Approval is pending.

@@ -2,7 +2,8 @@
 
 A 30-day Python and FastAPI learning repository. Day 1 contains Python fundamentals
 and progressively richer, read-only FastAPI examples. Day 2 adds collections,
-control flow and a tested Industrial Asset Management API. Days 3-30 remain planned.
+control flow and a tested Industrial Asset Management API. Day 3 adds Python functions, advanced concepts and Industrial Asset Intelligence.
+Days 4-30 remain planned.
 
 ## Learning objectives
 
@@ -71,3 +72,22 @@ methods passed (four real Uvicorn applications, HTTP endpoints and boundary chec
 Original endpoint outputs were compared before and after refactoring and matched.
 Swagger/ReDoc HTML and OpenAPI JSON were verified over HTTP; browser rendering was
 not tested. See [review report](REVIEW_REPORT.md) for limits and publication status.
+
+
+## Day 3: functions and advanced concepts
+
+Run the combined application from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn main:app --reload
+```
+
+Open `/playground` for Day 2 or `/playground/day-03` for Day 3. Both run in the
+same service. Day 3 includes ten interactive workbenches, fifteen coding references,
+thirty MCQs, and a Fetch dashboard backed by nine new APIs. Runtime modules are
+importable packages under `workshop/`; existing Day 2 launch commands retain
+compatibility. Day 1 standalone applications remain unchanged.
+
+See [Day 3 documentation](day-03-functions-and-advanced-concepts/README.md),
+[tasks](TASKS.md), and the [completion report](day-03-functions-and-advanced-concepts/COMPLETION_REPORT.md)
+for architecture, commands, actual test counts, deployment caveats and approval status.

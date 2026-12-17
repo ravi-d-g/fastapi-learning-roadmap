@@ -1,0 +1,11 @@
+Actual Chromium verification — 2026-12-17
+
+PASS: Real HTTP smoke: all nine Day 3 operations, health, docs and OpenAPI.
+PASS: Shared Day 2 light/dark colors, theme toggle, cross-day persistence and overview verified.
+PASS: All 10 workbenches execute actual Python and match explicit expectations.
+PASS: Editable inputs, reset, clipboard, malformed JSON, network failure and recovery.
+PASS: Visitor strings render as text; injected HTML never creates elements.
+PASS: All 15 challenges and 30 fixtures pass; independent self-report persists separately.
+PASS: All MCQs, grading, explanations, topic scores, retry and unanswered- score behavior.
+PASS: Fetch dashboard: filters, pagination, report, metrics, efficiency, lookup, HTTP 200/404/422 and latency.
+PASS: Desktop/mobile rendering has no horizontal overflow; progress remains unverified and can be cleared.

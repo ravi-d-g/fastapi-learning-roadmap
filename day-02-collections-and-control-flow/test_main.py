@@ -4,9 +4,10 @@ import importlib.util
 import runpy
 from pathlib import Path
 
-import main
 import pytest
 from fastapi.testclient import TestClient
+
+import workshop.legacy as main
 
 client = TestClient(main.app)
 ROOT = Path(__file__).parent
@@ -310,7 +311,11 @@ def test_exercise_edge_cases():
 
 def test_route_inventory():
     paths = client.get("/openapi.json").json()["paths"]
-    assert {path for path in paths if not path.startswith("/api/playground/")} == {
+    assert {
+        path
+        for path in paths
+        if not path.startswith(("/api/playground/", "/api/day-03/"))
+    } == {
         "/",
         "/health",
         "/assets",
@@ -332,5 +337,5 @@ def test_route_inventory():
     assert all(
         set(operations) == {"get"}
         for path, operations in paths.items()
-        if not path.startswith("/api/playground/")
+        if not path.startswith(("/api/playground/", "/api/day-03/"))
     )
